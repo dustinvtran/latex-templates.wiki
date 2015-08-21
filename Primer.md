@@ -1,1 +1,0 @@
-This is a primer to my LaTeX workflow. It is mostly for myself although I'm glad if others find it useful as well.
