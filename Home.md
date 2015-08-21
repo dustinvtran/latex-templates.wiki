@@ -39,5 +39,11 @@ LaTeX plugins in Vim are bloated. Don't use them.
 %!TEX root = main.tex
 ```
 
+## Preamble
+```
+
+```
+Always place this at the top of your preamble. See [explanation](http://www.howtotex.com/packages/the-nag-package-warns-you-for-incorrect-latex-usage/).
+
 ## General comments
 * `\PP` is a colored paragraph symbol, which I place at the beginning of any paragraph to denote that it is incomplete. I've found this to be perfect for drafting documents while retaining its general structure and not ruining it with bleeding red or TODO notes in caps.
