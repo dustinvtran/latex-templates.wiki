@@ -17,6 +17,19 @@ latexmk compiles and recompiles your document as many times as necessary. It doe
 
 Skim refreshes your rendered document live after recompilation, without changing its viewing location. This is in contrast to Preview, which sends you back to the top of the document. There are even better Linux alternatives honestly, although I've found Skim to be the best for Macs.
 
+## Environments
+### Figures
+### Tables
+### Algorithms
+### Code
+
+## Bibliographies
+On making bib files
+
+On natbib
+
+On Multiple bibliographies
+
 ## Text Editor tricks
 ### Auto-completion
 ### Snippets
