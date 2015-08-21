@@ -35,5 +35,8 @@ On Multiple bibliographies
 ### Snippets
 ### Compiling in Vim
 LaTeX plugins in Vim are bloated. Don't use them.
+```
+%!TEX root = main.tex
+```
 
 ## General comments
