@@ -41,7 +41,7 @@ LaTeX plugins in Vim are bloated. Don't use them.
 
 ## Preamble
 ```
-
+\RequirePackage[l2tabu, orthodox]{nag}
 ```
 Always place this at the top of your preamble. See [explanation](http://www.howtotex.com/packages/the-nag-package-warns-you-for-incorrect-latex-usage/).
 
