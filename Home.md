@@ -24,7 +24,7 @@ Skim refreshes your rendered document live after recompilation, without changing
 ### Code
 
 ## Bibliographies
-On making bib files
+On making bib files. The best cite key format is `kingman1993poisson`, following last name of the first author, year of publication, and first word of paper excluding nontrivial things like "The" and hyphens.
 
 On natbib
 
